@@ -1,5 +1,4 @@
 Welcome to the nstu wiki!
-<img width="1700" height="1000" alt="nstu" src="https://github.com/user-attachments/assets/16236a59-5fd7-4a58-8985-482ba0f31a06" />
 
 ---
 
